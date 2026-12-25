@@ -1,0 +1,40 @@
+name: darniya
+description: "Application de démonstration : rencontres sérieuses en vue du mariage."
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  dio: ^5.11.1
+  flutter_riverpod: ^3.5.0
+  flutter_secure_storage: ^11.2.0
+  go_router: ^18.2.1
+  intl: ^0.20.3
+  material_ui: ^1.14.0
+  uuid: ^4.7.0
+  web_socket_channel: ^3.0.3
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/fonts/OFL-ElMessiri.txt
+    - assets/fonts/OFL-ReadexPro.txt
+  fonts:
+    - family: ElMessiri
+      fonts:
+        - asset: assets/fonts/ElMessiri.ttf
+    - family: ReadexPro
+      fonts:
+        - asset: assets/fonts/ReadexPro.ttf
